@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา - โรงเรียนวัดบางกระเจ้า</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="logo_placeholder.png" alt="Logo" style="height: 50px; margin-right: 10px;">
+                    <div>โรงเรียนวัดบางกระเจ้า</div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="about.html">เกี่ยวกับโรงเรียน</a></li>
+                    <li><a href="staff.html">บุคลากร</a></li>
+                    <li><a href="curriculum.html">หลักสูตร</a></li>
+                    <li><a href="news.html">ข่าวสารและกิจกรรม</a></li>
+                    <li><a href="gallery.html">แกลเลอรี่</a></li>
+                    <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header" style="background-color: var(--primary-color); color: white; text-align: center; padding: 40px 0;">
+            <div class="container">
+                <h1>ติดต่อโรงเรียน</h1>
+                <p>สอบถามข้อมูล หรือแจ้งเรื่องราวต่าง ๆ ได้ที่นี่</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
+                    <div>
+                        <h2>ช่องทางการติดต่อ</h2>
+                        <ul style="margin-top: 20px;">
+                            <li style="margin-bottom: 20px;">
+                                <strong>ที่อยู่:</strong><br>
+                                เลขที่ 77 หมู่ 1 ต.บางกระเจ้า อ.พระประแดง จ.สมุทรปราการ 10130
+                            </li>
+                            <li style="margin-bottom: 20px;">
+                                <strong>เบอร์โทรศัพท์:</strong><br>
+                                02-xxx-xxxx (สำนักงานอำนวยการ)
+                            </li>
+                            <li style="margin-bottom: 20px;">
+                                <strong>อีเมล:</strong><br>
+                                contact@watbangkrachao.ac.th
+                            </li>
+                        </ul>
+                        
+                        <div class="map-placeholder" style="background: #ddd; height: 300px; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-top: 30px;">
+                            <p>Google Map Placeholder</p>
+                        </div>
+                    </div>
+                    
+                    <div style="background: var(--bg-alt); padding: 40px; border-radius: 10px;">
+                        <h3>ส่งข้อความถึงเรา</h3>
+                        <form style="margin-top: 25px;">
+                            <div style="margin-bottom: 15px;">
+                                <label style="display: block; margin-bottom: 5px;">ชื่อ-นามสกุล</label>
+                                <input type="text" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <label style="display: block; margin-bottom: 5px;">อีเมล</label>
+                                <input type="email" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <label style="display: block; margin-bottom: 5px;">เรื่องที่จะติดต่อ</label>
+                                <select style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                                    <option>สอบถามข้อมูลทั่วไป</option>
+                                    <option>สมัครเรียน</option>
+                                    <option>ติดต่อคุณครู</option>
+                                    <option>อื่น ๆ</option>
+                                </select>
+                            </div>
+                            <div style="margin-bottom: 20px;">
+                                <label style="display: block; margin-bottom: 5px;">ข้อความ</label>
+                                <textarea style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; height: 120px;"></textarea>
+                            </div>
+                            <button type="submit" class="btn" style="width: 100%; border: none;">ส่งข้อความ</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copy-right">
+                <p>&copy; 2026 โรงเรียนวัดบางกระเจ้า. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
